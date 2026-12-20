@@ -55,7 +55,7 @@ STS2Mod-死割/
 ├── pics/            封面与素材图
 ├── AGENTS.md        仓库协作规范
 ├── CHANGELOG.md     Keep a Changelog 单文件日志
-└── LICENSE           MIT（附游戏素材版权说明）
+└── LICENSE           MITNC-1.0（MIT + No Claude）
 ```
 
 ## 文档索引
@@ -82,8 +82,12 @@ STS2Mod-死割/
 - 感谢《杀戮尖塔 2》制作组为 mod 制作提供的便利。
 - 感谢 BaseLib 制作者提供的文档，感谢 GitHub 项目 [@jiegec/STS2RevertAnthony](https://github.com/jiegec/STS2RevertAnthony) 提供的源码参考。
 
-## 开源地址
+## 仓库地址
 
 https://github.com/Rim-World/STS2Mod-Replace-NotYet-with-Reaper
 
-卡牌名称、卡图、文本等素材版权归 Mega Crit Games, LLC 所有，本项目为非商业同人 mod，详见 [LICENSE](LICENSE)。
+## 许可
+
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
+
+卡牌名称、卡图、文本等素材版权归 Mega Crit Games, LLC 所有，本项目为非商业同人 mod；这些第三方素材不在本项目代码许可的授权范围内。
